@@ -32,7 +32,7 @@ After:
 
 
 
-As you can see, the object ExampleModel is now abstract class GenericModel (would be DiscreteTimeModel more appropriate name?) and it uses abstract trait InterestRateModel with abstract method rateModels, used by discCalc and implemented by concrete subclasses. 
+The object ExampleModel is now abstract class GenericModel (would the DiscreteTimeModel be more appropriate name?) and it uses abstract trait InterestRateModel with abstract method rateModels, used by discCalc and implemented by concrete subclasses. 
 
 Two traits, ArithmeticInterestRateModel and GeometricInrestRateModel are specific implementations of original PJE (Payton-Jones, Eber) and MH (Martin Haugh papers respectively.
 
