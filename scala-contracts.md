@@ -24,7 +24,7 @@ It is derived from [[Luenberger's Investment Science|http://www.amazon.com/Inves
 That code is in LatticeModelsFE1Examples.scala file. 
 
 Before:
-[[/images/examplesbeforerefactoring.png|width=200]]
+[[/images/examplesbeforerefactoring.png|width=400px]]
 
 After:
 
