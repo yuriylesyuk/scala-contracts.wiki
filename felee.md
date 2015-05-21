@@ -10,7 +10,7 @@ Introducing Financial Services Industry DSL (Domain-Specific Language), would ma
 
 I.e., during development/debugging of the algorithm(s), the code can be compiled into VBA/Python/Java and directly work against test data subset, meanwhile in production, we would be able to scale the code both vertically and horizontally, distributing computation or switching/mixing  backend storage as appropriate. 
 
-An availability of API runtime connections would allow us to reuse COTS libraries, or add custom functionality as required.
+An availability of API runtime connectors would allow us to reuse COTS libraries, or add custom functionality as required.
 
 The availability of such a domain-oriented language would enable a creation of a BA/QA oriented IDE-like front-end that could considerably improve the quality and productivity for end users.
 
