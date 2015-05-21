@@ -3,7 +3,7 @@
 fork from Channing Walton 
 
 ## Implementation Methodology
-I know, I know, its Agile as there is no alternative for it anymore.
+I know, I know, its Agile as there is no alternative for it anymore anyway.
 
 But I am old enough to be originally educated on RAD/JAD techniques and this article demonstrates benefits and assumptions behind heavy stress on the prototype as a product of RAD/JAD process.
 
