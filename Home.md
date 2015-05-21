@@ -1,6 +1,6 @@
 # Scala-Contracts Project
 
-fork from Channing Walton 
+forked from Channing Walton 
 
 ## Implementation Methodology
 I know-I know, it's Agile as there is no alternative for it anymore anyway.
