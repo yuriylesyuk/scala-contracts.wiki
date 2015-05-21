@@ -9,7 +9,7 @@ Before Interest Rate Model refactoring
 ## Interest Rate Model Refactoring
 
 Before:
-[[/images/examplesbeforerefactoring.png]]
+[[/images/examplesbeforerefactoring.png|width=200]]
 
 After:
 
