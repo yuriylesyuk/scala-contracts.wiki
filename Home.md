@@ -10,7 +10,7 @@ But I am old enough to be originally educated on RAD/JAD techniques and this art
 [[https://bobsleanlearning.wordpress.com/reference/what-is-rad-jad/]]
 
 ## Deployment Diagram
-![Scala Contracts Deployment Diagram](images/scala-contracts-deployment.png)
+[[images/scala-contracts-deployment.png]]
 
 
 ## [[FELEE|felee]]
