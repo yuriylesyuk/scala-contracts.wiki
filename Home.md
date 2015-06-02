@@ -9,12 +9,15 @@ But I am old enough to be originally educated on RAD/JAD techniques and this art
 
 [[https://bobsleanlearning.wordpress.com/reference/what-is-rad-jad/]]
 
-## Collateral
+## Deployment Diagram
+![Scala Contracts Deployment Diagram](images/scala-contracts-deployment.png)
+
 
 ## [[FELEE|felee]]
 
-## [[Financial Schematics Diagrams|finschemas]]
+## [[Scala Contracts UML|scala-contracts]]
+
+
+## Appendix C [[Financial Schematics Diagrams|finschemas]]
 After Mr. Goyder's one described in [[Optimal Architecture for modern analytics platforms|http://bfi.cl/papers/Goyder%20Gibbs%202011%20-%20Optimal%20architecture%20for%20modern%20analytics%20platforms.pdf]]
 15/03/2012, 26 pp paper, see Fig.1.
-
-## [[Scala Contracts UML|scala-contracts]]
