@@ -1,6 +1,13 @@
 # Scala-Contracts Project
 
-fork from Channing Walton 
+forked from Channing Walton 
+
+## Implementation Methodology
+I know-I know, it's Agile as there is no alternative for it anymore anyway.
+
+But I am old enough to be originally educated on RAD/JAD techniques and this article demonstrates benefits and assumptions behind heavy stress on the prototype as the product of RAD/JAD process as well as an overlap between two approaches.
+
+[[https://bobsleanlearning.wordpress.com/reference/what-is-rad-jad/]]
 
 ## Collateral
 
