@@ -46,9 +46,9 @@ I am old enough to be originally educated on RAD/JAD techniques and this article
 [[images/scala-contracts-deployment.png]]
 
 
-## [[FELEE|felee]]
+## [[FELEE| Fêlée]]
 
-## [[Scala Contracts UML|scala-contracts]]
+## [[Scala Contracts UML|Scala-Contracts UML Diagrams]]
 
 
 ## Appendix C [[Financial Schematics Diagrams|finschemas]]
