@@ -14,6 +14,19 @@ The working demos of the server, embedding the engine, and the client are deploy
 
 The server is accessible via http://scala-contracts-server.appspot.com URL and a tool like Postman can be used to interact with it directly.
 
+The client demo is on scala-contracts-client.appspot.com. It is finished at 85%. But already demonstrates a number of technics and technical decisions:
+
+* Angular2 forms and components;
+* Typescript and es6;
+* Usage of charting libraries: graphviz via Google Image Charts, and Line charts from Google Charts packages.
+
+The price of a security, in this case, a zero-coupon bond is calculated using Financial Engineering technics called binomial lattices. After a contract is processed by the -engine, the -server  exposes resultant lattice as a json datagram and the -client that renders it as the table or graphviz graph.
+
+The line is a price evolution as time progresses. 
+
+
+The graphviz diagrams restrict number of displayable horizons as a size of graphviz description is limited by length of a get URL request. The demo at http://scala-contracts-client.appspot.com/ can display results for longer horizons via means of the table.
+
 
 
 
