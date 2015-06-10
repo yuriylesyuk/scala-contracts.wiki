@@ -16,13 +16,13 @@ The server is accessible via http://scala-contracts-server.appspot.com URL and a
 
 [[images/scala-contracts-server-postman.png]]
 
-The client demo is on scala-contracts-client.appspot.com. It is finished at 85%, but it already demonstrates a number of technics and technical decisions:
+The client demo is on scala-contracts-client.appspot.com. It is finished at 85%, but it already demonstrates a number of techniques and technical decisions:
 
 * Angular2 forms and components;
 * Typescript and es6;
 * Usage of charting libraries: graphviz via Google Image Charts, and Line charts from Google Charts packages.
 
-The price of a security, in this case, a zero-coupon bond is calculated using Financial Engineering technics called binomial lattices. After a contract is processed by the -engine, the -server  exposes resultant lattice as a JSON datagram and the -client that renders it as the table or graphviz graph.
+The price of a security, in this case, a zero-coupon bond is calculated using Financial Engineering techniques called binomial lattices. After a contract is processed by the -engine, the -server  exposes resultant lattice as a JSON datagram and the -client that renders it as the table or graphviz graph.
 
 The line chart is a price evolution as time progresses. 
 [[images/scalaclient-lattice4.png]]
