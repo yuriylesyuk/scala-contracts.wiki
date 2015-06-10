@@ -34,9 +34,11 @@ The graphviz diagrams restrict number of displayable horizons as a size of graph
 
 
 ## Implementation Methodology
-I know-I know, it's Agile as there is no alternative for it anymore anyway.
+I know-I know, it supposed to be the Agile, as there is no alternative for it anymore anyway.
 
-But I am old enough to be originally educated on RAD/JAD techniques and this article demonstrates benefits and assumptions behind heavy stress on the prototype as the product of RAD/JAD process as well as an overlap between two approaches.
+Actually, it is RAD/JAD as described by James Martin. 
+
+I am old enough to be originally educated on RAD/JAD techniques and this article demonstrates benefits and assumptions behind heavy stress on the prototype as the product of RAD/JAD process as well as an overlap between two approaches.
 
 [[https://bobsleanlearning.wordpress.com/reference/what-is-rad-jad/]]
 
