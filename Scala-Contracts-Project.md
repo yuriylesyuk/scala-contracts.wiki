@@ -2,7 +2,7 @@
 
 The contracts engine is a domain-specific language for describing financial contracts, like bonds, futures, options, etc., as well as their combinations.
 
-It implements the ideas, based on seminal paper, written in 2000 by Haskell expect Simon Peyton-Jones and financial expert Jean-Marc Eber, describing  a usage of a functional language for the purpose of financial contracts description.
+It implements the ideas, based on a seminal paper, written in 2000 by Haskell expect Simon Peyton-Jones and financial expert Jean-Marc Eber, describing  a usage of a functional language for the purpose of financial contracts description.
 
 It is a port from a Haskell implementation written by Haskell expert Anton van Straaten in 2007 http://web.archive.org/web/20130326233424/http://contracts.scheming.org/.
 
