@@ -1,4 +1,4 @@
-## scala-contracts class diagram
+## Scala-contracts Class Diagram
 
 Before Interest Rate Model refactoring
 
@@ -46,8 +46,4 @@ So you can use this part of the diagram to 'navigate' among examples.
 
 Classes from .contracs.examples packages are broken into .models and .examples as per my sense of appropriateness. 
 
-
-## LatticeImage chart example
-
-[[/images/LatticeImageForPr1.png]]
 
