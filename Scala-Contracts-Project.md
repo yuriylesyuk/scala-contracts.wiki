@@ -4,9 +4,9 @@ It implements the ideas, based on a seminal paper, written in 2000 by Haskell ex
 
 It is a port from a Haskell implementation written by Haskell expert Anton van Straaten in 2007 http://web.archive.org/web/20130326233424/http://contracts.scheming.org/.
 
-In 2012, Scala expert Channing Walton has ported most of the DSL engine and recently I have joined him to finish the port and progress the work further by evolving additional functionality.
+In 2012, Scala expert Channing Walton has ported most of the DSL engine and recently Yuriy have joined him to finish the port and progress the work further by developing additional functionality.
 
-The three main components are contracts engine, server, and client. The engine is written in Scala; server - Scala/Lift, and client is an Angular2 Single-Page Application.
+The three main components are contracts engine, server, and client. The engine is written in Scala; server - Scala/Lift, and the client is Angular2 Single-Page Application.
 
 The working demos of the server, embedding the engine, and the client are deployed on the Google App Engine platform.
 
